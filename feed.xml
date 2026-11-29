@@ -11,7 +11,16 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Sat, 28 Nov 2026 04:25:58 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 04:24:56 +0000</lastBuildDate>
+    <item>
+      <title>Sunday 29 November</title>
+      <description>OCC shuts down United Fidelity Bank, the biggest US bank failure since 2024 · S&amp;P cuts its outlook on France's credit rating to negative · OpenAI counter-sues Apple over alleged theft of trade secrets · UK's Department for Work and Pensions confirms a cyber-attack · Experts: AI labs may be sitting on encryption-breaking maths findings</description>
+      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-11-29.mp3" length="1289664" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsboard-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 04:24:56 +0000</pubDate>
+      <itunes:duration>161</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Saturday 28 November</title>
       <description>Norse Atlantic Airways collapses into bankruptcy, cancels all flights · Nasdaq rises as Anthropic's stock jumps sharply · UK energy bills set to jump 26% in January after Iran war gas surge · Bank of England governor warns banks may pass £1.5bn tax rise to customers · Norway's mortgage rates on new home loans rose in October</description>
@@ -127,15 +136,6 @@
       <guid isPermaLink="false">newsboard-2026-11-16</guid>
       <pubDate>Mon, 16 Nov 2026 04:22:49 +0000</pubDate>
       <itunes:duration>132</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Sunday 15 November</title>
-      <description>SpaceX catches Starship's upper stage for first time, loses booster · Italy fines Meta €805m over access to Android users' photos · Researchers find Lovable AI apps leaking passports, 200,000 chats · Report: Nvidia used financing deals to keep GPU prices high · Google launches Gemini Decisions API for fast AI choices</description>
-      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-11-15.mp3" length="1198272" type="audio/mpeg"/>
-      <guid isPermaLink="false">newsboard-2026-11-15</guid>
-      <pubDate>Sun, 15 Nov 2026 04:25:58 +0000</pubDate>
-      <itunes:duration>150</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
