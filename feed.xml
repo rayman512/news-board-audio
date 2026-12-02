@@ -11,7 +11,16 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Tue, 01 Dec 2026 04:24:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 04:26:29 +0000</lastBuildDate>
+    <item>
+      <title>Wednesday 2 December</title>
+      <description>Warren Buffett dies at age 96, Berkshire Hathaway says · Ford to end 100 years of car production in Germany · Jensen Huang denies giving Nvidia secrets to alleged China spy · Google DeepMind launches CellGemma to speed cancer research · Parents sue Google to remove Gemini AI from schools</description>
+      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-02.mp3" length="1304832" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsboard-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 04:26:29 +0000</pubDate>
+      <itunes:duration>163</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Tuesday 1 December</title>
       <description>Anthropic says it cracked a form of post-quantum encryption, delays next model · Jensen Huang testifies before Congress today over China ties, Nvidia tightens exports · Norway's oil fund gains over 1,000bn kroner in a week as tech stocks rebound · Burnham confirms AI was used in DWP cyber-attack, benefit claimants warned of fraud · Norway's Conservatives warn new budget deal risks pushing up interest rates</description>
@@ -127,15 +136,6 @@
       <guid isPermaLink="false">newsboard-2026-11-19</guid>
       <pubDate>Thu, 19 Nov 2026 04:26:40 +0000</pubDate>
       <itunes:duration>168</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Wednesday 18 November</title>
-      <description>Fornebubanen cost overrun grows to 7.3bn kroner, total now 34.8bn · Nvidia posts bumper Q3 results, board confirms Huang will not return · OpenAI launches GPT-6.2 Astra and Sol models · Waymo pulls driverless taxis off every US freeway after California ban · US confirms investigation into Megaspeed over Nvidia chip exports to China</description>
-      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-11-18.mp3" length="1319232" type="audio/mpeg"/>
-      <guid isPermaLink="false">newsboard-2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 04:26:06 +0000</pubDate>
-      <itunes:duration>165</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
