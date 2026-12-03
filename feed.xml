@@ -11,7 +11,16 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Wed, 02 Dec 2026 04:26:29 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:26:46 +0000</lastBuildDate>
+    <item>
+      <title>Thursday 3 December</title>
+      <description>Google launches Gemini 4 Live and Gemini 4 Live Translate · Republicans say Huang was evasive, showed 'wilful blindness' · Pentagon confirms China tested a space weapon in October · Norway's current account surplus is highest since 2022 · Electric cars outsell petrol cars in the EU for a full year</description>
+      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-03.mp3" length="1242240" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsboard-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 04:26:46 +0000</pubDate>
+      <itunes:duration>155</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Wednesday 2 December</title>
       <description>Warren Buffett dies at age 96, Berkshire Hathaway says · Ford to end 100 years of car production in Germany · Jensen Huang denies giving Nvidia secrets to alleged China spy · Google DeepMind launches CellGemma to speed cancer research · Parents sue Google to remove Gemini AI from schools</description>
@@ -127,15 +136,6 @@
       <guid isPermaLink="false">newsboard-2026-11-20</guid>
       <pubDate>Fri, 20 Nov 2026 04:26:52 +0000</pubDate>
       <itunes:duration>169</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Thursday 19 November</title>
-      <description>Anthropic prices IPO, valuing it at up to $1.5tn ahead of Nasdaq debut · Nvidia halts AI chip sales to China despite White House approval · Google launches Gemini 4 Neon, a cheaper frontier model for coding · UK inflation rises again; typical energy bill to jump £443 a year · Fornebubanen overrun could raise Oslo toll fees, threaten other transit lines</description>
-      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-11-19.mp3" length="1345536" type="audio/mpeg"/>
-      <guid isPermaLink="false">newsboard-2026-11-19</guid>
-      <pubDate>Thu, 19 Nov 2026 04:26:40 +0000</pubDate>
-      <itunes:duration>168</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
