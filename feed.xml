@@ -11,7 +11,16 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Sat, 05 Dec 2026 04:29:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:28:28 +0000</lastBuildDate>
+    <item>
+      <title>Sunday 6 December</title>
+      <description>OpenAI and Anthropic tell NSA of cryptography flaw, speed up AI safeguards · UK unlocks £1.2bn miners' pension pot after decades of campaigning · Norway's oil and business groups warn of being sacrificed in budget talks · Thousands march in London to demand new AI regulation · Anthropic investor Jaan Tallinn warns of AI 'extinction' risk, urges action</description>
+      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-06.mp3" length="1376832" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsboard-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 04:28:28 +0000</pubDate>
+      <itunes:duration>172</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Saturday 5 December</title>
       <description>Huang says Nvidia chips reached China; Trump defends him as shares slide · US sheds 6,000 jobs in November, confounding forecasts of a 90,000 gain · Oslo auditor: one staffer tracks the nearly 35bn-kroner Fornebubanen project · Tech giants, including Google and OpenAI, agree 10 rules for AI after King's summit · OECD warns AI-driven crash and Middle East war threaten world growth</description>
@@ -127,15 +136,6 @@
       <guid isPermaLink="false">newsboard-2026-11-23</guid>
       <pubDate>Mon, 23 Nov 2026 04:27:00 +0000</pubDate>
       <itunes:duration>155</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Sunday 22 November</title>
-      <description>Outside mathematicians verify Anthropic's Claude-assisted Riemann proof · UN talks on banning autonomous weapons collapse amid Russian blocking · Bitcoin falls to its lowest price in over two years · Norway's oil fund chief calls Nvidia's Huang scandal 'piquant' · OpenAI details layered defences against AI model distillation attacks</description>
-      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-11-22.mp3" length="1391808" type="audio/mpeg"/>
-      <guid isPermaLink="false">newsboard-2026-11-22</guid>
-      <pubDate>Sun, 22 Nov 2026 04:25:47 +0000</pubDate>
-      <itunes:duration>174</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
