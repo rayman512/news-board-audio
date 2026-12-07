@@ -11,7 +11,16 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Sun, 06 Dec 2026 04:28:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:29:11 +0000</lastBuildDate>
+    <item>
+      <title>Monday 7 December</title>
+      <description>Wall Street's 23-hour trading day kicks off in Asia · Norway's budget parties scramble before Monday's vote · Fornebubanen overrun blamed on bureaucracy, not rising prices · YouTube excludes fully AI-made tracks from subscriber payouts · Markets brace for a US rate rise, Norway inflation data this week</description>
+      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-07.mp3" length="1256640" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsboard-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 04:29:11 +0000</pubDate>
+      <itunes:duration>157</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Sunday 6 December</title>
       <description>OpenAI and Anthropic tell NSA of cryptography flaw, speed up AI safeguards · UK unlocks £1.2bn miners' pension pot after decades of campaigning · Norway's oil and business groups warn of being sacrificed in budget talks · Thousands march in London to demand new AI regulation · Anthropic investor Jaan Tallinn warns of AI 'extinction' risk, urges action</description>
@@ -127,15 +136,6 @@
       <guid isPermaLink="false">newsboard-2026-11-24</guid>
       <pubDate>Tue, 24 Nov 2026 04:24:59 +0000</pubDate>
       <itunes:duration>157</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Monday 23 November</title>
-      <description>Lutnick resists resignation calls as Congress presses him on Nvidia's China chip leak · Silicon Valley workers worry the AI boom in San Francisco is overheating · South Korea's education minister resigns after AI exam-cheating scandal · NHO urges Norwegian workers to accept smaller pay rises to allow rate cuts · Centrica boss 'hugely concerned' as UK energy bills set to jump</description>
-      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-11-23.mp3" length="1244160" type="audio/mpeg"/>
-      <guid isPermaLink="false">newsboard-2026-11-23</guid>
-      <pubDate>Mon, 23 Nov 2026 04:27:00 +0000</pubDate>
-      <itunes:duration>155</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
