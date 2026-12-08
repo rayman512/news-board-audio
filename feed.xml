@@ -11,7 +11,16 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Mon, 07 Dec 2026 04:29:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:30:43 +0000</lastBuildDate>
+    <item>
+      <title>Tuesday 8 December</title>
+      <description>Tesla and SpaceX end talks on a mega-merger over valuation · Nvidia delays financial filing, citing 'material weakness' after Huang affair · Norway's budget parties reach a 2027 deal in the last hours before the vote · Fornebubanen chief asks politicians for 3.6bn kroner more · Nvidia, Microsoft and OpenAI agree a standard to connect AI agents</description>
+      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-08.mp3" length="1333248" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsboard-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 04:30:43 +0000</pubDate>
+      <itunes:duration>167</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Monday 7 December</title>
       <description>Wall Street's 23-hour trading day kicks off in Asia · Norway's budget parties scramble before Monday's vote · Fornebubanen overrun blamed on bureaucracy, not rising prices · YouTube excludes fully AI-made tracks from subscriber payouts · Markets brace for a US rate rise, Norway inflation data this week</description>
@@ -127,15 +136,6 @@
       <guid isPermaLink="false">newsboard-2026-11-25</guid>
       <pubDate>Wed, 25 Nov 2026 04:26:02 +0000</pubDate>
       <itunes:duration>163</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Tuesday 24 November</title>
-      <description>Nvidia reinstates Jensen Huang as CEO after Trump intervenes · Capita boss quits as shares crash 70% over pension failures · Oslo politicians demand a hearing over Fornebubanen's budget blowout · Anthropic launches Claude Ship to fix and merge its own pull requests · US to blacklist Megaspeed, Nvidia's top Asia buyer, over chip smuggling</description>
-      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-11-24.mp3" length="1255872" type="audio/mpeg"/>
-      <guid isPermaLink="false">newsboard-2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 04:24:59 +0000</pubDate>
-      <itunes:duration>157</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
