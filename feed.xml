@@ -11,7 +11,16 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Thu, 10 Dec 2026 04:27:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 04:26:42 +0000</lastBuildDate>
+    <item>
+      <title>Friday 11 December</title>
+      <description>Time magazine names Anthropic's Dario Amodei its 2026 Person of the Year · Huang discloses past security clearances at classified Congress hearing · Nscale pauses construction on Anthropic's West Virginia datacentre · US inflation holds at 3.7% in November as petrol prices ease · Critical Windows flaw under mass exploitation by multiple hackers</description>
+      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-11.mp3" length="1401408" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsboard-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 04:26:42 +0000</pubDate>
+      <itunes:duration>175</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Thursday 10 December</title>
       <description>Fed raises rates for second time this year, signals more hikes in 2027 · Nvidia cuts Jensen Huang's pay to $1, warns of fines over China spy scandal · AI attacks hit unemployment systems in at least 17 US states · Chinese AI model now matches Anthropic's Mythos at cyber-attacks, UK finds · UK takeover firm Melrose receives its own £8.8bn buyout bid</description>
@@ -127,15 +136,6 @@
       <guid isPermaLink="false">newsboard-2026-11-28</guid>
       <pubDate>Sat, 28 Nov 2026 04:25:58 +0000</pubDate>
       <itunes:duration>146</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Friday 27 November</title>
-      <description>Fornebubanen boss misled NRK viewers about her own salary · Norse Atlantic risks collapse without emergency funding · Spain's Hernández de Cos chosen as next ECB president · Norway's mainland economy grew just 0.1% last quarter · US states push back on Character.AI selling user chat data</description>
-      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-11-27.mp3" length="1206144" type="audio/mpeg"/>
-      <guid isPermaLink="false">newsboard-2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 04:25:51 +0000</pubDate>
-      <itunes:duration>151</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
