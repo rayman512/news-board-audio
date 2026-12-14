@@ -11,7 +11,16 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Sun, 13 Dec 2026 04:26:11 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 04:27:55 +0000</lastBuildDate>
+    <item>
+      <title>Monday 14 December</title>
+      <description>BP agrees $3.6bn deal to exit the North Sea after 60 years · Norway's krone slides as Fed rate path and falling oil weigh · Neighbour's 18-storey plan threatens daylight for Fornebu workers · Opponents seek to overturn new seaplane harbour deal at Lilleøya · OpenAI model matches experts on some cryo-EM molecular imaging tasks</description>
+      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-14.mp3" length="1158336" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsboard-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 04:27:55 +0000</pubDate>
+      <itunes:duration>145</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Sunday 13 December</title>
       <description>OpenAI posts machine-checked proofs of two historic math conjectures · Premier Inn, Gumtree and Jet2 hit as UK cyber-attack wave widens · Maryland declares state of emergency over cyber-attacks on state systems · Verge pushback: OpenAI's AI energy data undersells the real toll · UK considers reclassifying £90bn of water firms' debt as public</description>
@@ -127,15 +136,6 @@
       <guid isPermaLink="false">newsboard-2026-12-01</guid>
       <pubDate>Tue, 01 Dec 2026 04:24:41 +0000</pubDate>
       <itunes:duration>177</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Monday 30 November</title>
-      <description>Jensen Huang to testify before Congress this week over Nvidia-China chip concerns · Thames Water creditors offer UK government a 'golden share' in rescue deal · Millions still locked out of UK benefits after DWP cyber-attack · Fornebubanen's heavy consultant spending challenged as having 'no legal basis' · UK-EU reset deal's economic boost may be half what's claimed, Deutsche Bank says</description>
-      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-11-30.mp3" length="1150848" type="audio/mpeg"/>
-      <guid isPermaLink="false">newsboard-2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 04:26:16 +0000</pubDate>
-      <itunes:duration>144</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
