@@ -11,7 +11,16 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Mon, 14 Dec 2026 04:27:55 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:26:28 +0000</lastBuildDate>
+    <item>
+      <title>Tuesday 15 December</title>
+      <description>Anthropic's IPO formally closes, nearly four weeks after pricing at $83 a share · OpenAI launches Skydive, letting ChatGPT operate your Mac in real time · A month after 'Code Red,' Microsoft suffers another cloud outage · US signs trade deals with Vietnam and India at G20 summit · Norconsult to move HQ to Fornebu after Fredriksen's NPRO beats 39 rivals</description>
+      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-15.mp3" length="1366080" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsboard-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 04:26:28 +0000</pubDate>
+      <itunes:duration>171</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Monday 14 December</title>
       <description>BP agrees $3.6bn deal to exit the North Sea after 60 years · Norway's krone slides as Fed rate path and falling oil weigh · Neighbour's 18-storey plan threatens daylight for Fornebu workers · Opponents seek to overturn new seaplane harbour deal at Lilleøya · OpenAI model matches experts on some cryo-EM molecular imaging tasks</description>
@@ -127,15 +136,6 @@
       <guid isPermaLink="false">newsboard-2026-12-02</guid>
       <pubDate>Wed, 02 Dec 2026 04:26:29 +0000</pubDate>
       <itunes:duration>163</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Tuesday 1 December</title>
-      <description>Anthropic says it cracked a form of post-quantum encryption, delays next model · Jensen Huang testifies before Congress today over China ties, Nvidia tightens exports · Norway's oil fund gains over 1,000bn kroner in a week as tech stocks rebound · Burnham confirms AI was used in DWP cyber-attack, benefit claimants warned of fraud · Norway's Conservatives warn new budget deal risks pushing up interest rates</description>
-      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-01.mp3" length="1420416" type="audio/mpeg"/>
-      <guid isPermaLink="false">newsboard-2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 04:24:41 +0000</pubDate>
-      <itunes:duration>177</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
