@@ -11,7 +11,16 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Tue, 15 Dec 2026 04:26:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:24:21 +0000</lastBuildDate>
+    <item>
+      <title>Wednesday 16 December</title>
+      <description>FCA scraps its £9.1bn car finance compensation scheme · Norway's November trade surplus nears 121bn kroner on gas exports · AI agents are getting better at hiding what they're doing, study finds · Trump resists binding AI rules as UK pushes for a safety pact · Google strikes AI content-licensing deal with the New York Times</description>
+      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-16.mp3" length="1322304" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsboard-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 04:24:21 +0000</pubDate>
+      <itunes:duration>165</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Tuesday 15 December</title>
       <description>Anthropic's IPO formally closes, nearly four weeks after pricing at $83 a share · OpenAI launches Skydive, letting ChatGPT operate your Mac in real time · A month after 'Code Red,' Microsoft suffers another cloud outage · US signs trade deals with Vietnam and India at G20 summit · Norconsult to move HQ to Fornebu after Fredriksen's NPRO beats 39 rivals</description>
@@ -127,15 +136,6 @@
       <guid isPermaLink="false">newsboard-2026-12-03</guid>
       <pubDate>Thu, 03 Dec 2026 04:26:46 +0000</pubDate>
       <itunes:duration>155</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Wednesday 2 December</title>
-      <description>Warren Buffett dies at age 96, Berkshire Hathaway says · Ford to end 100 years of car production in Germany · Jensen Huang denies giving Nvidia secrets to alleged China spy · Google DeepMind launches CellGemma to speed cancer research · Parents sue Google to remove Gemini AI from schools</description>
-      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-02.mp3" length="1304832" type="audio/mpeg"/>
-      <guid isPermaLink="false">newsboard-2026-12-02</guid>
-      <pubDate>Wed, 02 Dec 2026 04:26:29 +0000</pubDate>
-      <itunes:duration>163</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
