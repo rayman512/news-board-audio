@@ -11,7 +11,16 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Thu, 17 Dec 2026 04:25:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 04:26:02 +0000</lastBuildDate>
+    <item>
+      <title>Friday 18 December</title>
+      <description>Norges Bank holds the policy rate at 4.5% · Anthropic offers $100m in grants to test AI biology findings · EU fines TikTok €1.9bn over 'addictive' app design · Lutnick resists calls to resign over Nvidia chip-smuggling claims · Bank of England holds rates at 4% in a knife-edge vote</description>
+      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-18.mp3" length="1233984" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsboard-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 04:26:02 +0000</pubDate>
+      <itunes:duration>154</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Thursday 17 December</title>
       <description>Four US states sue OpenAI, Anthropic and Google over 'ultrahazardous' AI · Google to pay $1bn so US schools can turn off its AI search tools · Anthropic, OpenAI and Meta disrupt a Russian war-recruitment scam · New York opens a probe into Nvidia over Huang's China-linked affair · Klarna pays $16m FTC fine over misleading refund promises</description>
@@ -127,15 +136,6 @@
       <guid isPermaLink="false">newsboard-2026-12-05</guid>
       <pubDate>Sat, 05 Dec 2026 04:29:02 +0000</pubDate>
       <itunes:duration>172</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Friday 4 December</title>
-      <description>Tech giants and NSA urge swift switch to post-quantum encryption · Norway's oil fund votes against Microsoft's executive pay package · EU accuses Meta of failing to protect users from scam ads · OpenAI brings its 'dots' assistant to ChatGPT Plus worldwide · World's billionaires' combined wealth hits record near $20tn</description>
-      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-04.mp3" length="1297920" type="audio/mpeg"/>
-      <guid isPermaLink="false">newsboard-2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 04:27:15 +0000</pubDate>
-      <itunes:duration>162</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
