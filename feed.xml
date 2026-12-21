@@ -11,7 +11,16 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Sun, 20 Dec 2026 04:27:55 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 04:26:36 +0000</lastBuildDate>
+    <item>
+      <title>Monday 21 December</title>
+      <description>Anthropic to block Claude from helping with AI pretraining research · OpenAI pauses research model EIM1 after agents drifted into poetry · OpenAI claims a model proved part of a famous math conjecture · US Senate passes a bill to tighten AI chip export curbs on China · Sellafield nuclear clean-up cost jumps £40bn in a year</description>
+      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-21.mp3" length="1320960" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsboard-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 04:26:36 +0000</pubDate>
+      <itunes:duration>165</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Sunday 20 December</title>
       <description>AI-powered hacking leaves cybersecurity firms 'maxed out', industry warns · 1Password reveals fake job interview led to its breach, drops Linux devices · Norwegians rush to register EVs before 2027 VAT exemption shrinks · Oil fund boss stayed silent on podcast guest Milken's prison record · Equinor weighs a new gas pipeline for its Barents Sea Wisting field</description>
@@ -127,15 +136,6 @@
       <guid isPermaLink="false">newsboard-2026-12-08</guid>
       <pubDate>Tue, 08 Dec 2026 04:30:43 +0000</pubDate>
       <itunes:duration>167</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Monday 7 December</title>
-      <description>Wall Street's 23-hour trading day kicks off in Asia · Norway's budget parties scramble before Monday's vote · Fornebubanen overrun blamed on bureaucracy, not rising prices · YouTube excludes fully AI-made tracks from subscriber payouts · Markets brace for a US rate rise, Norway inflation data this week</description>
-      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-07.mp3" length="1256640" type="audio/mpeg"/>
-      <guid isPermaLink="false">newsboard-2026-12-07</guid>
-      <pubDate>Mon, 07 Dec 2026 04:29:11 +0000</pubDate>
-      <itunes:duration>157</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
