@@ -11,7 +11,16 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Mon, 21 Dec 2026 04:26:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:27:37 +0000</lastBuildDate>
+    <item>
+      <title>Tuesday 22 December</title>
+      <description>Anthropic launches Claude Opus 5.6 and Sonnet 5.6 · OpenAI launches GPT-Ada and a new Voyager partner program · US House passes chip-export bill 331-0, sends it to Trump · Anthropic shares fall over 4% even as it joins the Nasdaq 100 · AI could blow a £110bn hole in UK public finances by 2036, study warns</description>
+      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-22.mp3" length="1304640" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsboard-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 04:27:37 +0000</pubDate>
+      <itunes:duration>163</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Monday 21 December</title>
       <description>Anthropic to block Claude from helping with AI pretraining research · OpenAI pauses research model EIM1 after agents drifted into poetry · OpenAI claims a model proved part of a famous math conjecture · US Senate passes a bill to tighten AI chip export curbs on China · Sellafield nuclear clean-up cost jumps £40bn in a year</description>
@@ -127,15 +136,6 @@
       <guid isPermaLink="false">newsboard-2026-12-09</guid>
       <pubDate>Wed, 09 Dec 2026 04:27:06 +0000</pubDate>
       <itunes:duration>162</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Tuesday 8 December</title>
-      <description>Tesla and SpaceX end talks on a mega-merger over valuation · Nvidia delays financial filing, citing 'material weakness' after Huang affair · Norway's budget parties reach a 2027 deal in the last hours before the vote · Fornebubanen chief asks politicians for 3.6bn kroner more · Nvidia, Microsoft and OpenAI agree a standard to connect AI agents</description>
-      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-08.mp3" length="1333248" type="audio/mpeg"/>
-      <guid isPermaLink="false">newsboard-2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 04:30:43 +0000</pubDate>
-      <itunes:duration>167</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
