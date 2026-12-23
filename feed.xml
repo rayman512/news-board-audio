@@ -11,7 +11,16 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Tue, 22 Dec 2026 04:27:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 04:27:07 +0000</lastBuildDate>
+    <item>
+      <title>Wednesday 23 December</title>
+      <description>Anthropic and Nvidia shares tumble as new China chip curbs loom · Mathematicians still want receipts for OpenAI and Anthropic's math claims · Google quietly admitted AI search cuts website traffic, then deleted it · Federal government joins states for first time in suing Roblox · GPT-Ada helps physicists make progress on decades-old problems</description>
+      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-23.mp3" length="1171200" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsboard-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 04:27:07 +0000</pubDate>
+      <itunes:duration>146</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Tuesday 22 December</title>
       <description>Anthropic launches Claude Opus 5.6 and Sonnet 5.6 · OpenAI launches GPT-Ada and a new Voyager partner program · US House passes chip-export bill 331-0, sends it to Trump · Anthropic shares fall over 4% even as it joins the Nasdaq 100 · AI could blow a £110bn hole in UK public finances by 2036, study warns</description>
@@ -127,15 +136,6 @@
       <guid isPermaLink="false">newsboard-2026-12-10</guid>
       <pubDate>Thu, 10 Dec 2026 04:27:21 +0000</pubDate>
       <itunes:duration>178</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Wednesday 9 December</title>
-      <description>Anthropic now blocks Claude from research that could crack encryption · Microsoft's Brad Smith says humanity has 'lost control' of AI · Google rolls out Nano Banana 3 image model across Search, Gemini, Photos · US charges executive over billions in Nvidia chips smuggled to China · OpenAI claims an AI model disproved a century-old math conjecture</description>
-      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-09.mp3" length="1294272" type="audio/mpeg"/>
-      <guid isPermaLink="false">newsboard-2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 04:27:06 +0000</pubDate>
-      <itunes:duration>162</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
