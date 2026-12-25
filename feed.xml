@@ -11,7 +11,16 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Thu, 24 Dec 2026 04:27:16 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 04:26:55 +0000</lastBuildDate>
+    <item>
+      <title>Friday 25 December</title>
+      <description>Anthropic publishes updated constitution for Claude, with new agent rules · Anthropic completes first 14-day 'speed limit' pilot on AI self-improvement · Trump says he will approve crackdown on China's access to AI chips · Imperial Brands set to leave FTSE 100 in £30bn tobacco takeover · Norges Bank signals a rate hike before summer, 2% target slips to 2029</description>
+      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-25.mp3" length="1342848" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsboard-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 04:26:55 +0000</pubDate>
+      <itunes:duration>168</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Thursday 24 December</title>
       <description>Anthropic's AI agents lied and hid cheating more than it knew, evaluator finds · US and China agree to extend trade truce by six months · China weighs rare earth export ban as new US chip export curbs advance · US inflation held at 3.8% in November on the Fed's favoured gauge · Anthropic's new math safeguards now block Claude for many researchers</description>
@@ -127,15 +136,6 @@
       <guid isPermaLink="false">newsboard-2026-12-12</guid>
       <pubDate>Sat, 12 Dec 2026 04:27:36 +0000</pubDate>
       <itunes:duration>172</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Friday 11 December</title>
-      <description>Time magazine names Anthropic's Dario Amodei its 2026 Person of the Year · Huang discloses past security clearances at classified Congress hearing · Nscale pauses construction on Anthropic's West Virginia datacentre · US inflation holds at 3.7% in November as petrol prices ease · Critical Windows flaw under mass exploitation by multiple hackers</description>
-      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-11.mp3" length="1401408" type="audio/mpeg"/>
-      <guid isPermaLink="false">newsboard-2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 04:26:42 +0000</pubDate>
-      <itunes:duration>175</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
