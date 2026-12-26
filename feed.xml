@@ -11,7 +11,16 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Fri, 25 Dec 2026 04:26:55 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 04:25:00 +0000</lastBuildDate>
+    <item>
+      <title>Saturday 26 December</title>
+      <description>Trump family's crypto ventures lost $8.5bn in value this year, FT says · China warns of economic chaos as Trump nears signing chip crackdown · King's Christmas address warns AI must not eclipse light of humanity · OpenAI previews GPT-Ada tool for building editable 3D animations · HMRC was owed £27bn in overdue UK tax this autumn, data shows</description>
+      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-26.mp3" length="1318080" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsboard-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 04:25:00 +0000</pubDate>
+      <itunes:duration>165</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Friday 25 December</title>
       <description>Anthropic publishes updated constitution for Claude, with new agent rules · Anthropic completes first 14-day 'speed limit' pilot on AI self-improvement · Trump says he will approve crackdown on China's access to AI chips · Imperial Brands set to leave FTSE 100 in £30bn tobacco takeover · Norges Bank signals a rate hike before summer, 2% target slips to 2029</description>
@@ -127,15 +136,6 @@
       <guid isPermaLink="false">newsboard-2026-12-13</guid>
       <pubDate>Sun, 13 Dec 2026 04:26:11 +0000</pubDate>
       <itunes:duration>181</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Saturday 12 December</title>
-      <description>OpenAI launches GPT-6.3 Astra with native video and audio understanding · Security flaws exposed passport data of Harry, Meghan and ex-PMs · Cyber-attack shuts down B&amp;Q, Wickes and Travis Perkins websites · UK economy stalled in October, below forecasts · Nscale denies plan to sell its paused West Virginia AI site</description>
-      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-12.mp3" length="1376064" type="audio/mpeg"/>
-      <guid isPermaLink="false">newsboard-2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 04:27:36 +0000</pubDate>
-      <itunes:duration>172</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
