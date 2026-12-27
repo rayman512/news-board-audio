@@ -11,7 +11,16 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Sat, 26 Dec 2026 04:25:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 04:24:46 +0000</lastBuildDate>
+    <item>
+      <title>Sunday 27 December</title>
+      <description>Poll finds Americans and Europeans distrust AI and want tighter rules · Anthropic researcher says Opus 5.6 is too cautious about its own rules · UK Boxing Day shop footfall falls 11% from last year · German dubbing actors fear being replaced by AI, BBC reports · Water network delays are holding up 67,000 new UK homes</description>
+      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-27.mp3" length="917760" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsboard-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 04:24:46 +0000</pubDate>
+      <itunes:duration>115</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Saturday 26 December</title>
       <description>Trump family's crypto ventures lost $8.5bn in value this year, FT says · China warns of economic chaos as Trump nears signing chip crackdown · King's Christmas address warns AI must not eclipse light of humanity · OpenAI previews GPT-Ada tool for building editable 3D animations · HMRC was owed £27bn in overdue UK tax this autumn, data shows</description>
@@ -127,15 +136,6 @@
       <guid isPermaLink="false">newsboard-2026-12-14</guid>
       <pubDate>Mon, 14 Dec 2026 04:27:55 +0000</pubDate>
       <itunes:duration>145</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Sunday 13 December</title>
-      <description>OpenAI posts machine-checked proofs of two historic math conjectures · Premier Inn, Gumtree and Jet2 hit as UK cyber-attack wave widens · Maryland declares state of emergency over cyber-attacks on state systems · Verge pushback: OpenAI's AI energy data undersells the real toll · UK considers reclassifying £90bn of water firms' debt as public</description>
-      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-13.mp3" length="1449984" type="audio/mpeg"/>
-      <guid isPermaLink="false">newsboard-2026-12-13</guid>
-      <pubDate>Sun, 13 Dec 2026 04:26:11 +0000</pubDate>
-      <itunes:duration>181</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
