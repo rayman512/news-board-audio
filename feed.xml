@@ -11,7 +11,16 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Sun, 27 Dec 2026 04:24:46 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:27:02 +0000</lastBuildDate>
+    <item>
+      <title>Monday 28 December</title>
+      <description>Trump says he won't sign AI chip export bill, but will let it pass · Singapore charges Megaspeed, cloud firm at heart of Nvidia chip scandal · DNB Finans breach may have exposed data on under 10,000 customers · Google DeepMind adds safeguards to stop Gemini aiding cryptanalysis · Vodafone says cyber-attack accessed some customers' data</description>
+      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-28.mp3" length="1239360" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsboard-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 04:27:02 +0000</pubDate>
+      <itunes:duration>155</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Sunday 27 December</title>
       <description>Poll finds Americans and Europeans distrust AI and want tighter rules · Anthropic researcher says Opus 5.6 is too cautious about its own rules · UK Boxing Day shop footfall falls 11% from last year · German dubbing actors fear being replaced by AI, BBC reports · Water network delays are holding up 67,000 new UK homes</description>
@@ -127,15 +136,6 @@
       <guid isPermaLink="false">newsboard-2026-12-15</guid>
       <pubDate>Tue, 15 Dec 2026 04:26:28 +0000</pubDate>
       <itunes:duration>171</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Monday 14 December</title>
-      <description>BP agrees $3.6bn deal to exit the North Sea after 60 years · Norway's krone slides as Fed rate path and falling oil weigh · Neighbour's 18-storey plan threatens daylight for Fornebu workers · Opponents seek to overturn new seaplane harbour deal at Lilleøya · OpenAI model matches experts on some cryo-EM molecular imaging tasks</description>
-      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-14.mp3" length="1158336" type="audio/mpeg"/>
-      <guid isPermaLink="false">newsboard-2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 04:27:55 +0000</pubDate>
-      <itunes:duration>145</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
