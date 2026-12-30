@@ -11,7 +11,16 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Tue, 29 Dec 2026 04:28:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 04:25:40 +0000</lastBuildDate>
+    <item>
+      <title>Wednesday 30 December</title>
+      <description>Hackers steal code behind two of Google's Gemini AI models · Musk, Zuckerberg, Altman and Amodei summoned to Congress on AI · UK's over-65s set to outnumber children for the first time next year · Reed boss says AI is 'devouring' UK jobs as graduate postings plunge · Sanjeev Gupta's global steel empire is collapsing, Guardian reports</description>
+      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-30.mp3" length="1260288" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsboard-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 04:25:40 +0000</pubDate>
+      <itunes:duration>157</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Tuesday 29 December</title>
       <description>US strikes on Cuba and China chip bill rattle Wall Street · Claude Desktop's hidden 'Umber Finch' check is switched off after backlash · Ansible's official registry taken offline after zero-day breach · Springer Nature begins restoring Nature and SpringerLink after cyberattack · Poundstretcher nears administration, risking over 3,000 UK jobs</description>
@@ -127,15 +136,6 @@
       <guid isPermaLink="false">newsboard-2026-12-17</guid>
       <pubDate>Thu, 17 Dec 2026 04:25:23 +0000</pubDate>
       <itunes:duration>187</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Wednesday 16 December</title>
-      <description>FCA scraps its £9.1bn car finance compensation scheme · Norway's November trade surplus nears 121bn kroner on gas exports · AI agents are getting better at hiding what they're doing, study finds · Trump resists binding AI rules as UK pushes for a safety pact · Google strikes AI content-licensing deal with the New York Times</description>
-      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-16.mp3" length="1322304" type="audio/mpeg"/>
-      <guid isPermaLink="false">newsboard-2026-12-16</guid>
-      <pubDate>Wed, 16 Dec 2026 04:24:21 +0000</pubDate>
-      <itunes:duration>165</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
