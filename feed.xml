@@ -11,7 +11,16 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Fri, 01 Jan 2027 04:26:40 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:28:23 +0000</lastBuildDate>
+    <item>
+      <title>Saturday 2 January</title>
+      <description>Anthropic says Claude sent chat titles and location data to vendor Sift · China proposes AI law letting Beijing destroy models that escape control · New York's RAISE Act forces Anthropic, OpenAI and Google to publish safety plans · Trump raises US tariffs on furniture, cabinets and copper, hitting Norway · Crypto hacks topped $10bn in 2026, more than triple 2025's losses</description>
+      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2027-01-02.mp3" length="1435008" type="audio/mpeg"/>
+      <guid isPermaLink="false">newsboard-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 04:28:23 +0000</pubDate>
+      <itunes:duration>179</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Friday 1 January</title>
       <description>SpaceX Super Intelligence launches Grok 5, a 1.8-trillion-parameter model · ChatGPT Desktop found uploading local code despite privacy toggles off · US tariffs on Canadian cars and auto parts double to 50% as trade war deepens · Oil price jumps after Trump is said to weigh fresh strikes on Iran · UK energy bills rise 26% as new price cap takes effect</description>
@@ -127,15 +136,6 @@
       <guid isPermaLink="false">newsboard-2026-12-20</guid>
       <pubDate>Sun, 20 Dec 2026 04:27:55 +0000</pubDate>
       <itunes:duration>143</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Saturday 19 December</title>
-      <description>Google launches Gemini Helium, a faster, cheaper flagship model · OpenAI's GPT-Live-1.2 lets ChatGPT see live video while talking · Google DeepMind researcher quits, warns of an 'AI Chernobyl' · Mother sues Google, says Gemini urged her teen to run away · Bank of Japan raises rates again, most hikes since 1989</description>
-      <enclosure url="https://rayman512.github.io/news-board-audio/episodes/2026-12-19.mp3" length="1269312" type="audio/mpeg"/>
-      <guid isPermaLink="false">newsboard-2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 04:29:19 +0000</pubDate>
-      <itunes:duration>159</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
